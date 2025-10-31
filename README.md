@@ -1,1 +1,2 @@
 # Circular-Array-Rotation-algo
+This C# program performs a circular rotation on an array and answers queries about its elements. The `circularArrayRotation` function rotates the array `a` to the right by `k` positions and, for each query, calculates the original index of the requested element using modular arithmetic to return the correct value. The `Main` method reads the array, rotation count, and queries from input, calls the function, and outputs the results.
